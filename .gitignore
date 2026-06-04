@@ -1,0 +1,60 @@
+# ==========================================
+# 📦 Dépendances et Modules (Lourd)
+# ==========================================
+node_modules/
+/frontend/node_modules/
+/services/*/node_moduales/
+/gateway/node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# ==========================================
+# 🔑 Sécurité et Variables d'environnement (Confidentiel)
+# ==========================================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.pem
+*.key
+
+# ==========================================
+# 🐳 Docker & Base de données (Données locales)
+# ==========================================
+.docker/
+# Ignorer les dossiers de données PostgreSQL locales si tu les as bindés
+pgdata/
+postgres-data/
+
+# ==========================================
+# 🛠️ Builds et Fichiers de compilation (Temporaire)
+# ==========================================
+dist/
+build/
+.cache/
+.vite/
+.eslintcache
+
+# ==========================================
+# 💻 Fichiers systèmes et IDE (Spécifique à ton PC)
+# ==========================================
+.公開
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# ==========================================
+# 📝 Logs (Fichiers de débogage)
+# ==========================================
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
